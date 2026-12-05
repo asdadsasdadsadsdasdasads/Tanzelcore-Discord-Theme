@@ -1,0 +1,249 @@
+/**
+ * @name Tanzelcore Full Transparent
+ * @author TANZELCORE
+ * @description Полностью прозрачная кислотно-зеленая тема в стиле Tanzelcore с черной обводкой шрифтов.
+ * @version 3.3.3
+ */
+/* Картинка на весь экран */
+body {
+  background-image: url("https://files.catbox.moe/uf6uhu.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* Обнуляем ВСЕ системные переменные цветов фона в новом Discord */
+:root, .theme-dark, .theme-light, #app-mount {
+  --background-primary: transparent !important;
+  --background-secondary: transparent !important;
+  --background-secondary-alt: transparent !important;
+  --background-tertiary: transparent !important;
+  --background-accent: transparent !important;
+  --background-floating: transparent !important;
+  --background-nested-floating: transparent !important;
+  --background-mobile-primary: transparent !important;
+  --background-mobile-secondary: transparent !important;
+  --bg-base-primary: transparent !important;
+  --bg-base-secondary: transparent !important;
+  --bg-base-tertiary: transparent !important;
+  --bg-surface-raised: transparent !important;
+  --bg-surface-overlay: transparent !important;
+  --bg-overlay-1: transparent !important;
+  --bg-overlay-2: transparent !important;
+  --bg-overlay-3: transparent !important;
+  --bg-overlay-app-frame: transparent !important;
+  --bg-overlay-chat: transparent !important;
+  --bg-overlay-home: transparent !important;
+  --bg-overlay-selected: rgba(0, 255, 65, 0.15) !important;
+  --bg-overlay-hover: rgba(0, 255, 65, 0.1) !important;
+  --channeltextarea-background: rgba(0, 0, 0, 0.3) !important;
+  --__header-bar-background: transparent !important;
+}
+
+/* Убираем остаточные фоны у главных контейнеров */
+#app-mount,
+[class*="app_"],
+[class*="bg_"],
+[class*="layers_"],
+[class*="layer_"],
+[class*="base_"],
+[class*="content_"],
+[class*="container_"],
+[class*="guilds_"],
+[class*="sidebar_"],
+[class*="sidebarList_"],
+[class*="panels_"],
+[class*="chat_"],
+[class*="chatContent_"],
+[class*="peopleColumn_"],
+[class*="nowPlayingColumn_"],
+[class*="scroller_"],
+[class*="wrapper_"],
+[class*="title_"],
+[class*="header_"],
+[class*="searchBar_"],
+[class*="itemCard_"],
+[class*="standardSidebarView_"],
+[class*="contentRegion_"],
+[class*="sidebarRegion_"] {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Четкая черная тень для текста, чтобы он читался на чистой картинке */
+* {
+  text-shadow: 0px 1px 2px #000000, 0px 0px 4px #000000 !important;
+}
+/* Добиваем оставшиеся серые колонки в новом дизайне Discord */
+:root, .theme-dark, .theme-light, #app-mount {
+  --background-surface-high: transparent !important;
+  --background-surface-higher: transparent !important;
+  --background-surface-highest: transparent !important;
+  --background-base-low: transparent !important;
+  --background-base-lower: transparent !important;
+  --background-base-lowest: transparent !important;
+  --background-mod-subtle: rgba(0, 0, 0, 0.25) !important;
+  --background-mod-normal: rgba(0, 0, 0, 0.35) !important;
+  --background-mod-strong: rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Делаем прозрачными список ЛС слева, вкладку друзей по центру, правую панель профиля и карточку в начале чата */
+nav[class*="privateChannels_"],
+div[class*="tabBody_"],
+aside[class*="outer_"],
+div[class*="inner_"],
+div[class*="overlay_"],
+div[class*="userProfileOuter_"],
+div[class*="userProfileInner_"],
+div[class*="card_"],
+div[class*="headerNormal_"],
+section[class*="container_"] {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+/* Убираем фон у правой панели профиля и карточки профиля в начале чата */
+aside,
+aside > div,
+div[class*="userPanelOuter_"],
+div[class*="userPanelInner_"],
+div[class*="userProfileOuterUnthemed_"],
+div[class*="profilePanel_"],
+div[class*="body_"][class*="scrollerBase_"],
+div[class*="container_"] > div[class*="header_"],
+div[class*="message_"] div[class*="container_"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  --profile-body-background-color: transparent !important;
+  --profile-gradient-primary-color: transparent !important;
+  --profile-gradient-secondary-color: transparent !important;
+  --profile-gradient-overlay-color: transparent !important;
+}
+
+/* Делаем текст внутри верхней карточки профиля белым (вместо темного на белом фоне) */
+div[class*="message_"] div[class*="container_"] * {
+  color: #ffffff !important;
+}
+{964B81A5-A469-40B6-8F96-28C5E420768B}.png
+/* Убираем фон у белой карточки приветствия в начале личных сообщений */
+main[class*="chatContent_"] div[class*="container_"] div,
+main[class*="chatContent_"] div[class*="container_"] span,
+main[class*="chatContent_"] div[class*="container_"] button {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Делаем текст внутри этой карточки белым, чтобы он не пропал на темном фоне */
+main[class*="chatContent_"] div[class*="container_"] * {
+  color: #ffffff !important;
+}
+/* === ФИНАЛЬНАЯ ПРОЗРАЧНОСТЬ ДЛЯ НАСТРОЕК, ПРОФИЛЕЙ И МЕНЮ === */
+
+/* 1. Полностью прозрачные Настройки Discord */
+div[class*="layer_"][aria-label*="Settings"],
+div[class*="standardSidebarView_"],
+div[class*="sidebarRegion_"],
+div[class*="sidebarRegionScroller_"],
+div[class*="contentRegion_"],
+div[class*="contentRegionScroller_"],
+div[class*="toolsContainer_"] {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* 2. Прозрачные карточки настроек и блоки Vencord внутри настроек */
+div[class*="cardPrimary_"],
+div[class*="card_"],
+div[class*="accountProfileCard_"],
+div[class*="background_"],
+div[class*="fieldList_"],
+div[class*="vc-settings-card"],
+div[class*="vc-addon-card"] {
+  background: rgba(0, 0, 0, 0.25) !important;
+  background-color: rgba(0, 0, 0, 0.25) !important;
+  backdrop-filter: blur(2px) !important;
+}
+
+/* 3. Всплывающие окна профилей при клике на аватарку */
+div[class*="userPopoutOuter_"],
+div[class*="userPopoutInner_"],
+div[class*="userProfileModalOuter_"],
+div[class*="userProfileModalInner_"],
+div[class*="overlayBackground_"] {
+  background: rgba(0, 0, 0, 0.3) !important;
+  background-color: rgba(0, 0, 0, 0.3) !important;
+  backdrop-filter: blur(3px) !important;
+  --profile-body-background-color: transparent !important;
+  --profile-gradient-primary-color: transparent !important;
+  --profile-gradient-secondary-color: transparent !important;
+}
+
+/* 4. Контекстные меню (ПКМ), панель смайликов/GIF и поиск */
+div[class*="menu_"],
+div[class*="drawerSizingWrapper_"],
+div[class*="contentWrapper_"],
+div[class*="emojiPicker_"],
+div[class*="inspector_"],
+div[class*="categoryList_"],
+div[class*="searchResultsWrap_"],
+div[class*="autocomplete_"] {
+  background: rgba(0, 0, 0, 0.45) !important;
+  background-color: rgba(0, 0, 0, 0.45) !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+/* 5. Самая верхняя системная полоска Windows (с кнопками свернуть/закрыть) */
+div[class*="typeWindows_"],
+div[class*="titleBar_"] {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+/* === ПЛОТНАЯ ЧЕРНАЯ ОБВОДКА ДЛЯ НИКОВ И ТЕКСТА === */
+
+/* 1. Ники в чате, в списке ЛС слева, в списке участников и в профиле */
+[class*="username_"],
+[class*="name_"],
+[class*="nick_"],
+[class*="nickname_"],
+[class*="userTagUsername_"],
+[class*="title_"],
+h1, h2, h3 {
+  text-shadow: 
+    -1.5px -1.5px 0 #000000,  
+     1.5px -1.5px 0 #000000,
+    -1.5px  1.5px 0 #000000,
+     1.5px  1.5px 0 #000000,
+     0px   -1.5px 0 #000000,
+     0px    1.5px 0 #000000,
+    -1.5px  0px   0 #000000,
+     1.5px  0px   0 #000000,
+     0px    2px   4px #000000 !important;
+}
+
+/* 2. Усиленная читаемость для самих сообщений и статусов */
+[class*="messageContent_"],
+[class*="subtext_"],
+[class*="activityText_"] {
+  text-shadow: 
+    -1px -1px 0 #000000,  
+     1px -1px 0 #000000,
+    -1px  1px 0 #000000,
+     1px  1px 0 #000000,
+     0px  1px 3px #000000 !important;
+}
+/* === НАСТОЯЩАЯ ЖИРНАЯ ЧЕРНАЯ ОБВОДКА ДЛЯ НИКОВ === */
+#app-mount [class*="username_"],
+#app-mount [class*="name_"],
+#app-mount [class*="nick_"],
+#app-mount [class*="nickname_"],
+#app-mount [class*="userTagUsername_"],
+#app-mount h1, 
+#app-mount h2, 
+#app-mount h3,
+#app-mount span[class*="username"],
+#app-mount div[class*="name"] {
+  -webkit-text-stroke: 3px #000000 !important;
+  paint-order: stroke fill !important;
+  text-shadow: 0px 0px 4px #000000, 0px 2px 4px #000000 !important;
+}
